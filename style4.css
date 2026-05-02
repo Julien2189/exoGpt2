@@ -1,0 +1,204 @@
+:root {
+    --bg-page: #0f172a;
+    --bg-header: #020617;
+    --bg-card: #1e293b;
+    --bg-card-light: #334155;
+
+    --text-main: #e5e7eb;
+    --text-secondary: #cbd5e1;
+    --text-muted: #94a3b8;
+
+    --accent: #38bdf8;
+    --accent-dark: #2563eb;
+
+    --border: #334155;
+    --shadow: rgba(0, 0, 0, 0.35);
+}
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+body {
+    background:var(--bg-page);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: var(--text-main);
+
+}
+html {
+    width: 100%;
+    min-height: 100vh;
+}
+.header {
+    width: 100%;
+    height: auto;
+    background:var(--bg-header) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+}
+.logo
+{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-main);
+}
+.menu {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: end;
+    text-align: center;
+    gap: 20px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-header);
+}
+.menu-btn {
+    position: absolute ;
+    top: 10px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: var(--text-main);
+}
+.menu a {
+    color: var(--text-secondary);
+    text-decoration:  none;
+}
+.menu a:hover {
+    color: var(--accent);
+}
+main{
+    padding: 10px;
+    margin: 20px ;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid transparent;
+    justify-content: center;
+    align-items: center;
+}
+.hero {
+    border: 1px solid var(--border);
+    background: rgba(30,41,59,0.45);
+    box-shadow: 0 20px 50px var(--shadow);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: safe;
+    align-items: center;
+    text-align: center;
+}
+.hero-content {
+    display: flex;
+    width: 120%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 20px var(--shadow);
+    background: var(--bg-card);
+    padding: 10px;
+    margin: 20px;
+    gap: 20px;
+    border-radius: 20px;
+}
+.hero-content p {
+    color: var(--text-secondary);
+    gap: 10px;
+    padding: 10px;
+    margin: 10px;
+}
+.hero-content h2 {
+    color: var(--text-main);
+}
+.badge {
+    border: 1px solid rgba(56,189,248,0.4);
+    background: rgba(56,189,248,0.12);
+    color: var(--accent);
+}
+.hero-actions {
+    margin: 20px;
+    padding: 20px;
+    gap: 20px;
+    color: rgb(86, 65, 65);
+    display:  flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.hero-actions a , .hero-actions button {
+    background: var(--accent-dark);
+    color: white;
+    border: none;
+}
+.hero-actions a:hover,
+.hero-actions button:hover {
+    background: #1d4ed8;
+}
+.hero-actions a {
+    text-decoration: none;
+     background: blue;
+    color: #919cb5;
+    padding: 10px;
+    width: 160px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(32, 23, 23, 0.3);
+}
+.hero-card {
+    width: 80%;
+    height: 100%;
+    color: aquamarine;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid green;
+    gap: 20px;
+    padding: 20px;
+    margin: 30px;
+    inset: 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(32, 23, 23, 0.3);
+}
+.stats {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    padding: 20px;
+    
+}
+.section {
+    border: 1px solid red;
+    margin: 20px ;
+    padding: 20px ;
+}
+.projects-grid {
+    border: 1px solid yellow;
+}
+.project-card {
+    border: 1px solid brown;
+}
+.btn-primary {
+    background: blue;
+    color: #919cb5;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    
+}
+
