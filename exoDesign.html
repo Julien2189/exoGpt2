@@ -192,6 +192,21 @@
             </button>
         </div>
     </div>
-
+    <script>
+        const modal = document.getElementById('modal')  ;
+        const closeModal = document.getElementById('closeModal') ; 
+        const accordionBtn = document.getElementById('accordionBtn') ;
+        accordionBtn.addEventListener(('click') , () => {
+            modal.classList.toggle('active') ;
+        }) ; 
+        closeModal.addEventListener(('click') , () =>{
+            modal.classList.remove('active') ;
+        }); 
+        const menu = document.getElementById('menu') ;
+        const menuBtn = document.getElementById('menuBtn') ; 
+        menuBtn.addEventListener(("click") , ()=>{
+            menu.classList.toggle('active') ;
+        })
+    </script>
 </body>
 </html>
